@@ -1,0 +1,22 @@
+{
+  "wallet_address": "0x71C7656EC7ab88b098defB751B7401B5f6d8976F",
+  "balances": {
+    "USDC": 150.50,
+    "ETH": 0.05,
+    "SHIB": 1500000,
+    "PEPE": 40000,
+    "DUST_TOKEN_1": 0.00001,
+    "DUST_TOKEN_2": 0.000004
+  },
+  "active_positions": {
+    "aave_v3": {
+      "collateral": {"ETH": 1.5},
+      "borrowed": {"USDC": 3000},
+      "health_factor": 1.05
+    }
+  },
+  "recent_transactions": [
+    {"hash": "0xabc...", "status": "failed", "gas_used": 150000, "gas_price_gwei": 45},
+    {"hash": "0xdef...", "status": "failed", "gas_used": 120000, "gas_price_gwei": 60}
+  ]
+}
